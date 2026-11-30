@@ -1,259 +1,160 @@
-# 30-Day Project Priority Plan
+<div align="center">
 
-## Main Goal
+ 
+#  **Aditi Kaushik**
+ 
 
-Get allocated to a project within the one-month notice period.
+### Packaged App Development Senior Analyst
+**Java • SQL • Application Support • SAP IBP Aspirant**
 
-> **Rule for this month:** Prioritize only the skills and actions that can improve the chances of project allocation within 30 days.
+📍 Noida, Uttar Pradesh, India &nbsp;|&nbsp;
+📧 [Email](mailto:09aditikaushik1@gmail.com) &nbsp;|&nbsp;
+💼 [LinkedIn](https://www.linkedin.com/in/adiiti-kaushik/) &nbsp;|&nbsp;
+🐙 [GitHub](https://github.com/aditik-kaushik)
 
-## Target Project Routes
+</div>
+---
 
-1. **SAP IBP / Supply Chain Planning**
-2. **Java, SQL, Application or Production Support**
-3. **Data Analysis using SQL, Excel and basic Power BI**
+## Professional Summary
 
-## Current Strengths
+IT professional with **6+ years of experience** in application development and support across banking, telecom and life-sciences environments. Skilled in **Java 8/Java EE, SQL, application support, root cause analysis, issue management, master data management, and production-log analysis using Splunk**. Experienced in client communication, requirement gathering, cross-functional coordination, and business-process support.
 
-- More than 6 years of IT experience
-- Java 8 EE
-- SQL: SQL Server, PostgreSQL and MySQL
-- Application and ERP support
-- SAP IBP Demand Planning theory
-- Supply Chain and Planning concepts
-- Data Analysis and Root Cause Analysis
-- Splunk
-- MDM Reltio
-- Client communication and requirement gathering
-- C_AIG certification
+Currently developing specialization in **SAP Integrated Business Planning (SAP IBP)**, with knowledge of Demand Planning, forecasting, planning areas, planning levels, master data, key figures, planning operators, forecast accuracy, supply-planning concepts, and exception management. **C_AIG certified**, with a long-term focus on combining supply-chain planning, data analytics, and enterprise AI.
 
-## Priority Order
+---
 
-### Priority 0: Project Search and Profile Visibility
+## Core Competencies
 
-**Start immediately and continue every day.**
+- Application Development and Support
+- Production Support and Issue Management
+- Root Cause Analysis and Problem Solving
+- Client Communication and Requirement Gathering
+- Cross-functional Collaboration
+- Business Process Mapping and Process Improvement
+- ERP Support and Master Data Management
+- Data Analysis and SQL-based Investigation
 
-- Update internal profile and resume.
-- Add the C_AIG certification.
-- Prepare two versions of the profile:
-  - SAP IBP and Supply Chain profile
-  - Java, SQL and Application Support profile
-- Contact project managers, staffing teams, managers and colleagues.
-- Apply to SAP IBP, supply-chain, SQL, Java support, production support, ERP support, MDM, Splunk and data-analysis opportunities.
-- Target at least **five relevant project conversations or applications per working day**.
+---
 
-### Priority 1: SQL Interview Preparation
+## Technical Skills
 
-**Target duration: 1 week**
+| Area | Skills |
+|---|---|
+| **Programming** | Java 8, Java EE |
+| **Databases** | SQL, Microsoft SQL Server, PostgreSQL, MySQL |
+| **SAP IBP** | Demand Planning, Forecasting, Planning Areas, Planning Levels, Master Data, Key Figures, Planning Operators, Forecast Accuracy, Time-Series Planning, Supply Planning, Demand-Supply Balancing, Exception Management |
+| **Data & Analytics** | Microsoft Excel, Data Analysis, Root Cause Analysis, Business Process Mapping, Data Modeling fundamentals |
+| **Enterprise Tools** | Splunk, MDM Reltio, Confluence, Service Marketplace |
+| **Currently Developing** | Advanced Excel, Power BI, DBT, Python data-cleaning scripts |
 
-Focus on:
+---
 
-- Joins
-- Subqueries
-- Common Table Expressions
-- Window functions
-- `ROW_NUMBER`, `RANK` and `DENSE_RANK`
-- `CASE` expressions
-- Aggregate functions
-- Date and string functions
-- Data-analysis queries
-- SQL interview questions
+## Professional Experience
 
-**Expected result:** Write and explain common SQL queries without relying on tutorials.
+### Accenture
 
-### Priority 2: Advanced Excel
+**Packaged App Development Senior Analyst**  
+**Overall experience: 6+ years**
 
-**Target duration: 1 week**
+- Supported enterprise applications across banking and life-sciences business environments.
+- Worked with Java and SQL-based applications for operational support, troubleshooting, and issue resolution.
+- Investigated application and data issues using SQL queries, application logs, and Splunk.
+- Performed root cause analysis, documented findings, and supported corrective and preventive actions.
+- Worked with Microsoft SQL Server, PostgreSQL, and MySQL for data validation and technical investigation.
+- Supported master-data processes using MDM Reltio and assisted with data-quality and issue-resolution activities.
+- Coordinated with technical teams, business stakeholders, and cross-functional teams to clarify requirements and resolve incidents.
+- Contributed to issue management, process improvement, and business-process mapping.
+- Communicated investigation progress, risks, resolutions, and follow-up actions to relevant stakeholders.
 
-Focus on:
+---
 
-- XLOOKUP
-- INDEX and MATCH
-- SUMIFS and COUNTIFS
-- IF and IFERROR
-- PivotTables and PivotCharts
-- Conditional formatting
-- Data cleaning
-- Power Query basics
+## SAP IBP & Supply Chain Knowledge
 
-**Expected result:** Create a small supply-chain analysis workbook.
+### Demand Planning
 
-### Priority 3: SAP IBP Foundations and Demand Planning
+- Demand-planning process and cross-functional planning concepts
+- Historical demand and statistical-forecasting concepts
+- Forecast accuracy and exception-based planning
+- Planner adjustments and consensus-demand concepts
+- Demand and supply balancing
 
-**Continue throughout the month.**
+### SAP IBP Configuration Concepts
 
-Focus on:
+- Planning Areas and Planning Levels
+- Time Profiles
+- Master Data Types
+- Stored and Calculated Key Figures
+- Planning Operators
+- Excel Add-In concepts
 
-- IBP100 concepts
-- Planning areas
-- Planning levels
-- Time profiles
-- Master data types
-- Key figures
-- Stored and calculated key figures
-- Planning operators
-- Statistical forecasting
-- Forecast accuracy
-- Demand planning process
-- Consensus demand
-- Exception management
-- Excel add-in concepts
+### Learning Targets
 
-**Expected result:** Clearly explain an end-to-end SAP IBP Demand Planning scenario in an interview.
+- IBP100: SAP IBP for Supply Chain, Overview
+- IBP700: Time-Series-Based Supply Planning Optimizer
+- IBP3800: Order-Based Supply Planning with SAP IBP Response
+- SAP IBP certification
 
-### Priority 4: Data Modeling
+---
 
-**Target duration: 4 to 5 days**
+## Portfolio Project
 
-Focus on:
+### Supply Chain Demand Planning and Analytics
 
-- Fact and dimension tables
-- Grain and granularity
-- Primary and foreign keys
-- Star schema
-- Snowflake schema
-- Relationships
-- OLTP and OLAP
+**Type:** Self-learning project in development
 
-**Expected result:** Design and explain a simple supply-chain star schema.
+Creating a supply-chain planning scenario using product, customer, location, historical demand, forecast, inventory, and supply data.
 
-### Priority 5: Basic Power BI
+**Planned workflow:**
 
-**Target duration: 7 to 10 days**
+`Historical Demand → Data Preparation → Forecast → Forecast Accuracy → Planner Adjustment → Consensus Demand → Inventory and Supply Analysis → Exceptions`
 
-Focus on:
+**Planned deliverables:**
 
-- Importing Excel and CSV data
-- Power Query transformations
-- Table relationships
-- Star schema
-- Basic DAX measures
-- KPI cards
-- Trend charts
-- Filters and slicers
+- Excel-based demand and forecast analysis
+- Supply-chain dimensional data model
+- Forecast-error and forecast-accuracy calculations
+- Power BI Demand Planning dashboard
+- Project documentation covering the business problem, approach, results, and limitations
 
-**Expected result:** Build one Demand Planning dashboard showing:
+> This is a self-learning portfolio project and is not represented as client or production SAP IBP implementation experience.
 
-- Actual demand
-- Forecast demand
-- Forecast error
-- Forecast accuracy
-- Inventory
-- Product and location trends
+---
 
-### Priority 6: Python Data Cleaning
+## Certification
 
-**Optional, only if the higher priorities are progressing well.**
+- **C_AIG – SAP Certified Associate: SAP Generative AI Developer**
 
-**Target duration: 3 to 5 days**
+---
 
-Focus on:
+## Education
 
-- pandas
-- Reading CSV and Excel files
-- Removing duplicates
-- Handling missing values
-- Standardizing dates and text
-- Filtering and grouping
-- Merging datasets
-- Exporting cleaned data
+**Post Graduate Diploma in International Business Opeerations**  
+IGNOU, Delhi | 2025
 
-## Pause for This Month
 
-Do not spend significant time on:
+**Bachelors of Science**  
+Maharishi Dayanand University, Rohtak | 2019
 
-- dbt
-- Deep Microsoft Fabric learning
-- IBP700 deep specialization
-- IBP3800 deep specialization
-- Another certification
-- Intensive IELTS preparation, unless the examination is already booked
+---
 
-Maintain French for only **20 to 30 minutes per day**.
+## Languages
 
-## Four-Week Schedule
+- Hindi
+- English
+- French – currently progressing toward B2
+- Japanese – prior learning exposure
 
-### Week 1: Become Immediately Deployable
+---
 
-- Update profiles and resume.
-- Start daily project applications and networking.
-- Refresh SQL.
-- Learn the selected Advanced Excel topics.
-- Revise SAP IBP fundamentals daily.
+## Career Focus
 
-### Week 2: Build Demonstrable Knowledge
+Seeking an immediate project opportunity in one of the following areas:
 
-- Complete Data Modeling fundamentals.
-- Create a supply-chain star schema.
-- Build the SAP IBP Demand Planning practice scenario.
-- Continue project applications and interview preparation.
+- SAP IBP / Supply Chain Planning Support
+- Java, SQL, Application Support, or Production Support
+- ERP, MDM Reltio, or Splunk Support
+- SQL, Excel, or Data Analysis
 
-### Week 3: Create a Small Portfolio Project
+---
 
-- Build a Power BI Demand Planning dashboard.
-- Connect Excel, Data Modeling and Power BI.
-- Prepare to explain the project in five minutes.
-- Continue SAP IBP and SQL interview practice.
-
-### Week 4: Interview and Allocation Focus
-
-- Reduce new learning.
-- Practice SAP IBP, SQL and support interview questions.
-- Prepare production-support examples using the STAR method.
-- Follow up on all project leads.
-- Expand applications across all three target routes.
-
-## Recommended Daily Schedule
-
-| Activity | Daily Time |
-|---|---:|
-| Project search, networking and applications | 60–90 minutes |
-| SAP IBP | 60 minutes |
-| SQL, Excel, Data Modeling or Power BI | 60 minutes |
-| Interview preparation | 30 minutes |
-| French maintenance | 20–30 minutes |
-
-## Practice Project
-
-### Supply Chain Demand Planning Dashboard
-
-Use a dataset containing:
-
-- Product
-- Customer
-- Location
-- Month
-- Actual demand
-- Forecast demand
-- Inventory
-- Supply
-
-Build the following flow:
-
-1. Clean the data in Excel or Power Query.
-2. Create fact and dimension tables.
-3. Calculate forecast error and forecast accuracy.
-4. Build a Power BI dashboard.
-5. Document the business problem, approach, results and limitations.
-
-Describe this honestly as a **self-learning or practice project**, not as client experience.
-
-## Success Measures for Day 30
-
-- [ ] Two updated professional profiles
-- [ ] C_AIG certification added to profiles
-- [ ] SQL is interview-ready
-- [ ] Advanced Excel topics completed
-- [ ] SAP IBP Demand Planning fundamentals revised
-- [ ] One SAP IBP practice scenario documented
-- [ ] Data Modeling fundamentals completed
-- [ ] One basic Power BI dashboard completed
-- [ ] Support and project interview answers prepared
-- [ ] 80 to 100 targeted applications, contacts or project conversations attempted
-
-## Final Career Positioning
-
-> **Primary target:** SAP IBP or Supply Chain Planning project  
-> **Immediate safety route:** Java, SQL, Application Support, Production Support, ERP Support, MDM or Splunk project  
-> **Additional route:** SQL, Excel and basic Power BI data-analysis project
-
-For this month, choose **project allocation over collecting more certificates or beginning large new technologies**.
+*Last updated: November 2026*
